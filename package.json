@@ -10,7 +10,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SteamDeckHomebrew/decky-plugin-template.git"
+    "url": "git+https://github.com/aarron-lee/SimpleDeckyTDP.git"
   },
   "keywords": [
     "decky",
